@@ -23,7 +23,9 @@ Task 3 submission: analysis of 200,000 marketing campaigns (2021) to find where 
 - Conversions = Clicks × Conversion_Rate
 - Aggregated 200,000 rows into 360 channel × type × month groups with pandas
 - Built the interactive dashboard in HTML and JavaScript
-
+**
+- > Completed as part of the Future Interns data analytics internship.**
+**
 ## Limitations
 The dataset has no lead stages (MQL, SQL), so the funnel uses impressions, clicks and conversions. Uniform results across segments suggest simulated data.
 
